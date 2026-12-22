@@ -9,7 +9,7 @@ void setup()
   Serial.println (Result::GetText (EResult::SUCCESS));
   Serial.println (Result::GetText (EResult::InProgress));
   Serial.println (Result::GetText ((EResult)44));
-  Serial.println (Result::GetText (EResult::FAIL_Buffer_GetBytes));
+  Serial.println (Result::GetText (EResult::FAIL_Buffer_ReadBytes));
   Serial.println (Result::GetText (EResult::FAIL_Buffer_Overlap));
   Serial.println (Result::GetText ((EResult)333));
 

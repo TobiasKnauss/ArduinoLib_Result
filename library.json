@@ -1,6 +1,6 @@
 {
   "name": "Result",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "A collection of frequently used function results (return values): common results, common failures.",
   "keywords": ["Arduino", "result", "function", "return", "success", "failure", "failure code"],
   "repository": {
@@ -16,8 +16,5 @@
   "license": "MIT",
   "frameworks": "arduino",
   "platforms": "atmelavr",
-  "headers": "Result.h",
-  "dependencies": {
-    "Streaming": "https://github.com/TobiasKnauss/ArduinoLIB_Streaming"
-  }
+  "headers": "Result.h"
 }
